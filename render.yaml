@@ -1,0 +1,26 @@
+databases:
+  - name: freecourse-finder-db
+    plan: free
+    databaseName: freecourse_finder
+
+services:
+  - type: web
+    name: freecourse-finder
+    runtime: python
+    plan: free
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn config.wsgi:application"
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.1
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DJANGO_ALLOWED_HOSTS
+        value: ".onrender.com"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: freecourse-finder-db
+          property: connectionString
