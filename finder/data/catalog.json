@@ -1,0 +1,984 @@
+{
+  "platforms": [
+    {
+      "name": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/",
+      "domain": "cs50.harvard.edu",
+      "mark": "CS"
+    },
+    {
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/learn",
+      "domain": "kaggle.com/learn",
+      "mark": "K"
+    },
+    {
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/",
+      "domain": "freecodecamp.org/learn",
+      "mark": "fC"
+    },
+    {
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/training/",
+      "domain": "learn.microsoft.com",
+      "mark": "M"
+    },
+    {
+      "name": "Google Developers",
+      "url": "https://developers.google.com/learn",
+      "domain": "developers.google.com",
+      "mark": "G"
+    },
+    {
+      "name": "Google Skillshop",
+      "url": "https://skillshop.withgoogle.com/",
+      "domain": "skillshop.withgoogle.com",
+      "mark": "G"
+    },
+    {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "domain": "ocw.mit.edu",
+      "mark": "MIT"
+    },
+    {
+      "name": "OpenLearn",
+      "url": "https://www.open.edu/openlearn/",
+      "domain": "open.edu/openlearn",
+      "mark": "OL"
+    },
+    {
+      "name": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "domain": "khanacademy.org",
+      "mark": "KA"
+    },
+    {
+      "name": "HubSpot Academy",
+      "url": "https://academy.hubspot.com/",
+      "domain": "academy.hubspot.com",
+      "mark": "H"
+    },
+    {
+      "name": "IBM SkillsBuild",
+      "url": "https://skillsbuild.org/",
+      "domain": "skillsbuild.org",
+      "mark": "IBM"
+    },
+    {
+      "name": "Cisco Networking Academy",
+      "url": "https://www.netacad.com/",
+      "domain": "netacad.com",
+      "mark": "C"
+    },
+    {
+      "name": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/",
+      "domain": "skillbuilder.aws",
+      "mark": "AWS"
+    },
+    {
+      "name": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "domain": "theodinproject.com",
+      "mark": "O"
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/learn",
+      "domain": "huggingface.co/learn",
+      "mark": "HF"
+    },
+    {
+      "name": "fast.ai",
+      "url": "https://course.fast.ai/",
+      "domain": "course.fast.ai",
+      "mark": "FA"
+    },
+    {
+      "name": "Full Stack Open",
+      "url": "https://fullstackopen.com/en/",
+      "domain": "fullstackopen.com",
+      "mark": "FS"
+    },
+    {
+      "name": "GitHub Skills",
+      "url": "https://skills.github.com/",
+      "domain": "skills.github.com",
+      "mark": "GH"
+    },
+    {
+      "name": "DataTalks.Club",
+      "url": "https://datatalks.club/",
+      "domain": "datatalks.club",
+      "mark": "DT"
+    },
+    {
+      "name": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "domain": "swayam.gov.in",
+      "mark": "SW"
+    },
+    {
+      "name": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "domain": "nptel.ac.in",
+      "mark": "NP"
+    },
+    {
+      "name": "Coursera",
+      "url": "https://www.coursera.org/",
+      "domain": "coursera.org",
+      "mark": "CO"
+    },
+    {
+      "name": "edX",
+      "url": "https://www.edx.org/",
+      "domain": "edx.org",
+      "mark": "edX"
+    },
+    {
+      "name": "Udemy",
+      "url": "https://www.udemy.com/",
+      "domain": "udemy.com",
+      "mark": "U"
+    },
+    {
+      "name": "Alison",
+      "url": "https://alison.com/",
+      "domain": "alison.com",
+      "mark": "A"
+    },
+    {
+      "name": "FutureLearn",
+      "url": "https://www.futurelearn.com/",
+      "domain": "futurelearn.com",
+      "mark": "FL"
+    },
+    {
+      "name": "Class Central",
+      "url": "https://www.classcentral.com/",
+      "domain": "classcentral.com",
+      "mark": "CC"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/",
+      "domain": "youtube.com",
+      "mark": "YT"
+    },
+    {
+      "name": "Elements of AI",
+      "url": "https://www.elementsofai.com/",
+      "domain": "elementsofai.com",
+      "mark": "EA"
+    },
+    {
+      "name": "Saylor Academy",
+      "url": "https://learn.saylor.org/",
+      "domain": "learn.saylor.org",
+      "mark": "SA"
+    },
+    {
+      "name": "Figma",
+      "url": "https://help.figma.com/",
+      "domain": "help.figma.com",
+      "mark": "F"
+    },
+    {
+      "name": "free Excel training",
+      "url": "https://www.gcfglobal.org/en/",
+      "domain": "gcfglobal.org",
+      "mark": "GC"
+    },
+    {
+      "name": "PortSwigger Academy",
+      "url": "https://portswigger.net/web-security",
+      "domain": "portswigger.net/web-security",
+      "mark": "PS"
+    },
+    {
+      "name": "Tableau",
+      "url": "https://www.tableau.com/learn/training",
+      "domain": "tableau.com",
+      "mark": "T"
+    },
+    {
+      "name": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/",
+      "domain": "learnenglish.britishcouncil.org",
+      "mark": "BC"
+    },
+    {
+      "name": "OpenStax",
+      "url": "https://openstax.org/",
+      "domain": "openstax.org",
+      "mark": "OS"
+    },
+    {
+      "name": "Marginal Revolution University",
+      "url": "https://mru.org/",
+      "domain": "mru.org",
+      "mark": "MR"
+    },
+    {
+      "name": "The Carpentries",
+      "url": "https://carpentries.org/",
+      "domain": "carpentries.org",
+      "mark": "TC"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "provider": "Harvard CS50",
+      "title": "CS50 Python",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/python/",
+      "description": "Build Python programs, handle exceptions and write tests."
+    },
+    {
+      "id": 2,
+      "provider": "Harvard CS50",
+      "title": "CS50 Introduction to Computer Science",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/x/",
+      "description": "Learn algorithms, C, Python, SQL and computing fundamentals."
+    },
+    {
+      "id": 3,
+      "provider": "Harvard CS50",
+      "title": "CS50 SQL",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/sql/",
+      "description": "Design databases and query relational data."
+    },
+    {
+      "id": 4,
+      "provider": "Harvard CS50",
+      "title": "CS50 AI with Python",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/ai/",
+      "description": "Explore search, machine learning and neural networks."
+    },
+    {
+      "id": 5,
+      "provider": "Harvard CS50",
+      "title": "CS50 Web Programming",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/web/",
+      "description": "Develop web apps using Python, JavaScript and SQL."
+    },
+    {
+      "id": 6,
+      "provider": "Harvard CS50",
+      "title": "CS50 Cybersecurity",
+      "category": "Cybersecurity",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://cs50.harvard.edu/cybersecurity/",
+      "description": "Understand security threats and protect digital systems."
+    },
+    {
+      "id": 7,
+      "provider": "Kaggle",
+      "title": "Python",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/python",
+      "description": "Practice Python in interactive notebooks."
+    },
+    {
+      "id": 8,
+      "provider": "Kaggle",
+      "title": "Pandas",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "description": "Manipulate and explore tabular datasets."
+    },
+    {
+      "id": 9,
+      "provider": "Kaggle",
+      "title": "Intro to SQL",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "description": "Query data using SQL and BigQuery."
+    },
+    {
+      "id": 10,
+      "provider": "Kaggle",
+      "title": "Advanced SQL",
+      "category": "Data & Analytics",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "description": "Practice joins, analytics and efficient queries."
+    },
+    {
+      "id": 11,
+      "provider": "Kaggle",
+      "title": "Data Visualization",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "description": "Create charts and communicate insights."
+    },
+    {
+      "id": 12,
+      "provider": "Kaggle",
+      "title": "Intro to Machine Learning",
+      "category": "AI & ML",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "description": "Build and validate predictive models."
+    },
+    {
+      "id": 13,
+      "provider": "Kaggle",
+      "title": "Intermediate Machine Learning",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+      "description": "Handle missing data and improve model performance."
+    },
+    {
+      "id": 14,
+      "provider": "Kaggle",
+      "title": "Feature Engineering",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/feature-engineering",
+      "description": "Create better inputs for machine learning models."
+    },
+    {
+      "id": 15,
+      "provider": "Kaggle",
+      "title": "Intro to Deep Learning",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+      "description": "Train neural networks for structured data."
+    },
+    {
+      "id": 16,
+      "provider": "Kaggle",
+      "title": "Computer Vision",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/computer-vision",
+      "description": "Learn convolutional networks and image classification."
+    },
+    {
+      "id": 17,
+      "provider": "Kaggle",
+      "title": "Data Cleaning",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "description": "Handle inconsistent, missing and messy data."
+    },
+    {
+      "id": 18,
+      "provider": "Kaggle",
+      "title": "Time Series",
+      "category": "Data & Analytics",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/time-series",
+      "description": "Model patterns and forecast time series."
+    },
+    {
+      "id": 19,
+      "provider": "Kaggle",
+      "title": "Intro to AI Ethics",
+      "category": "AI & ML",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
+      "description": "Understand fairness and responsible AI."
+    },
+    {
+      "id": 20,
+      "provider": "Google Developers",
+      "title": "Machine Learning Crash Course",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "description": "Learn practical ML concepts and evaluation."
+    },
+    {
+      "id": 21,
+      "provider": "Google Developers",
+      "title": "Learn HTML",
+      "category": "Web Development",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://web.dev/learn/html",
+      "description": "Study semantic HTML and accessible pages."
+    },
+    {
+      "id": 22,
+      "provider": "Google Developers",
+      "title": "Learn CSS",
+      "category": "Web Development",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://web.dev/learn/css",
+      "description": "Learn layout, typography and responsive design."
+    },
+    {
+      "id": 23,
+      "provider": "Google Developers",
+      "title": "Learn JavaScript",
+      "category": "Web Development",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://web.dev/learn/javascript",
+      "description": "Explore modern JavaScript fundamentals."
+    },
+    {
+      "id": 24,
+      "provider": "Google Developers",
+      "title": "Learn Accessibility",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://web.dev/learn/accessibility",
+      "description": "Build more inclusive web experiences."
+    },
+    {
+      "id": 25,
+      "provider": "Microsoft Learn",
+      "title": "Get started with Power BI",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/",
+      "description": "Explore business intelligence and reports."
+    },
+    {
+      "id": 26,
+      "provider": "Microsoft Learn",
+      "title": "Get started with C#",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/",
+      "description": "Write your first C# applications."
+    },
+    {
+      "id": 27,
+      "provider": "Microsoft Learn",
+      "title": "Describe cloud concepts",
+      "category": "Cloud & DevOps",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+      "description": "Learn basic cloud computing and service models."
+    },
+    {
+      "id": 28,
+      "provider": "MIT OpenCourseWare",
+      "title": "Introduction to Computer Science and Programming in Python",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "audit",
+      "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "description": "Study programming and computational thinking with open materials."
+    },
+    {
+      "id": 29,
+      "provider": "MIT OpenCourseWare",
+      "title": "Linear Algebra",
+      "category": "Math & Science",
+      "level": "Intermediate",
+      "access": "audit",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "description": "Study matrices, vector spaces and linear transformations."
+    },
+    {
+      "id": 30,
+      "provider": "MIT OpenCourseWare",
+      "title": "Single Variable Calculus",
+      "category": "Math & Science",
+      "level": "Intermediate",
+      "access": "audit",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "description": "Explore differentiation and integration."
+    },
+    {
+      "id": 31,
+      "provider": "MIT OpenCourseWare",
+      "title": "Introduction to Algorithms",
+      "category": "Programming",
+      "level": "Advanced",
+      "access": "audit",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "description": "Study data structures and algorithm design."
+    },
+    {
+      "id": 32,
+      "provider": "Khan Academy",
+      "title": "Statistics and Probability",
+      "category": "Math & Science",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "description": "Learn distributions, probability and inference."
+    },
+    {
+      "id": 33,
+      "provider": "Khan Academy",
+      "title": "Linear Algebra",
+      "category": "Math & Science",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.khanacademy.org/math/linear-algebra",
+      "description": "Practice vectors, matrices and transformations."
+    },
+    {
+      "id": 34,
+      "provider": "Khan Academy",
+      "title": "Finance and Capital Markets",
+      "category": "Finance",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
+      "description": "Understand interest, investments and finance basics."
+    },
+    {
+      "id": 35,
+      "provider": "Khan Academy",
+      "title": "Microeconomics",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.khanacademy.org/economics-finance-domain/microeconomics",
+      "description": "Understand supply, demand and markets."
+    },
+    {
+      "id": 36,
+      "provider": "Khan Academy",
+      "title": "Macroeconomics",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.khanacademy.org/economics-finance-domain/macroeconomics",
+      "description": "Learn inflation, GDP and monetary policy."
+    },
+    {
+      "id": 37,
+      "provider": "HubSpot Academy",
+      "title": "Digital Marketing Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/digital-marketing",
+      "description": "Learn digital marketing strategy and channels."
+    },
+    {
+      "id": 38,
+      "provider": "HubSpot Academy",
+      "title": "Inbound Marketing Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/inbound-marketing",
+      "description": "Attract and engage customers with inbound methods."
+    },
+    {
+      "id": 39,
+      "provider": "HubSpot Academy",
+      "title": "Content Marketing Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/content-marketing",
+      "description": "Plan and create effective content."
+    },
+    {
+      "id": 40,
+      "provider": "HubSpot Academy",
+      "title": "SEO Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/seo-training",
+      "description": "Understand search engine optimization fundamentals."
+    },
+    {
+      "id": 41,
+      "provider": "HubSpot Academy",
+      "title": "Email Marketing Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/email-marketing",
+      "description": "Create effective email campaigns."
+    },
+    {
+      "id": 42,
+      "provider": "HubSpot Academy",
+      "title": "Social Media Marketing Certification",
+      "category": "Marketing",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/social-media",
+      "description": "Build a social media strategy."
+    },
+    {
+      "id": 43,
+      "provider": "HubSpot Academy",
+      "title": "Inbound Sales Certification",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "cert",
+      "url": "https://academy.hubspot.com/courses/inbound-sales",
+      "description": "Learn a customer-focused sales process."
+    },
+    {
+      "id": 44,
+      "provider": "The Odin Project",
+      "title": "Foundations",
+      "category": "Web Development",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+      "description": "Practice Git, HTML, CSS and JavaScript."
+    },
+    {
+      "id": 45,
+      "provider": "The Odin Project",
+      "title": "Full Stack JavaScript",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.theodinproject.com/paths/full-stack-javascript",
+      "description": "Build full-stack projects with JavaScript."
+    },
+    {
+      "id": 46,
+      "provider": "The Odin Project",
+      "title": "Full Stack Ruby on Rails",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails",
+      "description": "Develop server-side and full-stack applications."
+    },
+    {
+      "id": 47,
+      "provider": "Hugging Face",
+      "title": "LLM Course",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "description": "Explore transformers and language models."
+    },
+    {
+      "id": 48,
+      "provider": "Hugging Face",
+      "title": "Agents Course",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+      "description": "Build and understand AI agents."
+    },
+    {
+      "id": 49,
+      "provider": "Hugging Face",
+      "title": "Deep RL Course",
+      "category": "AI & ML",
+      "level": "Advanced",
+      "access": "free",
+      "url": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+      "description": "Explore deep reinforcement learning."
+    },
+    {
+      "id": 50,
+      "provider": "fast.ai",
+      "title": "Practical Deep Learning for Coders",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://course.fast.ai/",
+      "description": "Train practical neural network models."
+    },
+    {
+      "id": 51,
+      "provider": "Full Stack Open",
+      "title": "Full Stack Open",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://fullstackopen.com/en/",
+      "description": "Learn React, Node.js and modern web development."
+    },
+    {
+      "id": 52,
+      "provider": "GitHub Skills",
+      "title": "Introduction to GitHub",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://github.com/skills/introduction-to-github",
+      "description": "Practice repositories, commits and pull requests."
+    },
+    {
+      "id": 53,
+      "provider": "GitHub Skills",
+      "title": "Communicate using Markdown",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://github.com/skills/communicate-using-markdown",
+      "description": "Write structured documentation with Markdown."
+    },
+    {
+      "id": 54,
+      "provider": "GitHub Skills",
+      "title": "Hello GitHub Actions",
+      "category": "Cloud & DevOps",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://github.com/skills/hello-github-actions",
+      "description": "Automate workflows with GitHub Actions."
+    },
+    {
+      "id": 55,
+      "provider": "DataTalks.Club",
+      "title": "Data Engineering Zoomcamp",
+      "category": "Data & Analytics",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "description": "Build pipelines and work with data infrastructure."
+    },
+    {
+      "id": 56,
+      "provider": "DataTalks.Club",
+      "title": "Machine Learning Zoomcamp",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+      "description": "Build and deploy machine learning projects."
+    },
+    {
+      "id": 57,
+      "provider": "DataTalks.Club",
+      "title": "MLOps Zoomcamp",
+      "category": "AI & ML",
+      "level": "Advanced",
+      "access": "free",
+      "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+      "description": "Learn model deployment and operational workflows."
+    },
+    {
+      "id": 58,
+      "provider": "DataTalks.Club",
+      "title": "LLM Zoomcamp",
+      "category": "AI & ML",
+      "level": "Intermediate",
+      "access": "free",
+      "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+      "description": "Explore retrieval and language model applications."
+    },
+    {
+      "id": 59,
+      "provider": "Elements of AI",
+      "title": "Introduction to AI",
+      "category": "AI & ML",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://course.elementsofai.com/",
+      "description": "Understand artificial intelligence without coding prerequisites."
+    },
+    {
+      "id": 60,
+      "provider": "Saylor Academy",
+      "title": "Introduction to Business",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://learn.saylor.org/course/view.php?id=6",
+      "description": "Explore business fundamentals and operations."
+    },
+    {
+      "id": 61,
+      "provider": "free Excel training",
+      "title": "Excel",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/excel/",
+      "description": "Learn spreadsheets, formulas, charts and formatting."
+    },
+    {
+      "id": 62,
+      "provider": "free Excel training",
+      "title": "Google Sheets",
+      "category": "Data & Analytics",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/googlespreadsheets/",
+      "description": "Work with online spreadsheets and collaboration."
+    },
+    {
+      "id": 63,
+      "provider": "free Excel training",
+      "title": "Word",
+      "category": "Career Skills",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/word/",
+      "description": "Create and format professional documents."
+    },
+    {
+      "id": 64,
+      "provider": "free Excel training",
+      "title": "PowerPoint",
+      "category": "Career Skills",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/powerpoint/",
+      "description": "Design presentations and communicate ideas."
+    },
+    {
+      "id": 65,
+      "provider": "free Excel training",
+      "title": "Job Search and Networking",
+      "category": "Career Skills",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/jobsearchandnetworking/",
+      "description": "Build effective job search and networking skills."
+    },
+    {
+      "id": 66,
+      "provider": "free Excel training",
+      "title": "Interviewing Skills",
+      "category": "Career Skills",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://edu.gcfglobal.org/en/interviewingskills/",
+      "description": "Prepare for job interviews and common questions."
+    },
+    {
+      "id": 67,
+      "provider": "PortSwigger Academy",
+      "title": "Web Security Academy",
+      "category": "Cybersecurity",
+      "level": "All levels",
+      "access": "free",
+      "url": "https://portswigger.net/web-security",
+      "description": "Practice web security concepts through interactive labs."
+    },
+    {
+      "id": 68,
+      "provider": "British Council",
+      "title": "English Grammar",
+      "category": "Languages",
+      "level": "All levels",
+      "access": "free",
+      "url": "https://learnenglish.britishcouncil.org/grammar",
+      "description": "Practice English grammar at different levels."
+    },
+    {
+      "id": 69,
+      "provider": "British Council",
+      "title": "English Speaking",
+      "category": "Languages",
+      "level": "All levels",
+      "access": "free",
+      "url": "https://learnenglish.britishcouncil.org/skills/speaking",
+      "description": "Build spoken English through structured practice."
+    },
+    {
+      "id": 70,
+      "provider": "British Council",
+      "title": "English Listening",
+      "category": "Languages",
+      "level": "All levels",
+      "access": "free",
+      "url": "https://learnenglish.britishcouncil.org/skills/listening",
+      "description": "Improve listening comprehension and vocabulary."
+    },
+    {
+      "id": 71,
+      "provider": "Marginal Revolution University",
+      "title": "Principles of Economics: Microeconomics",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://mru.org/principles-economics-microeconomics",
+      "description": "Study incentives, trade and market behavior."
+    },
+    {
+      "id": 72,
+      "provider": "Marginal Revolution University",
+      "title": "Principles of Economics: Macroeconomics",
+      "category": "Business",
+      "level": "Beginner",
+      "access": "free",
+      "url": "https://mru.org/principles-economics-macroeconomics",
+      "description": "Explore economic growth and business cycles."
+    },
+    {
+      "id": 73,
+      "provider": "The Carpentries",
+      "title": "Programming with Python",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "audit",
+      "url": "https://swcarpentry.github.io/python-novice-inflammation/",
+      "description": "Learn Python with scientific data examples."
+    },
+    {
+      "id": 74,
+      "provider": "The Carpentries",
+      "title": "Version Control with Git",
+      "category": "Programming",
+      "level": "Beginner",
+      "access": "audit",
+      "url": "https://swcarpentry.github.io/git-novice/",
+      "description": "Understand version control and collaboration."
+    },
+    {
+      "id": 75,
+      "provider": "The Carpentries",
+      "title": "The Unix Shell",
+      "category": "Cloud & DevOps",
+      "level": "Beginner",
+      "access": "audit",
+      "url": "https://swcarpentry.github.io/shell-novice/",
+      "description": "Use command-line tools and automate tasks."
+    }
+  ]
+}
