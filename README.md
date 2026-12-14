@@ -17,7 +17,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe manage.py runserver
 ```
 
-3. Open http://127.0.0.1:8000/ . Do not use Live Server for Django templates.
+3. Live Demo :-https://freecourse-finder.onrender.com/
 
 On macOS/Linux, use `.venv/bin/python` instead of `.\.venv\Scripts\python.exe`.
 
